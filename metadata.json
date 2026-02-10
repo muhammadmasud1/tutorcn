@@ -1,0 +1,9 @@
+
+{
+  "name": "MASUD LANGUAGE LAB",
+  "description": "Premium AI-powered Chinese language tutor by Masud Language Lab. Features text, audio, and video calls with expert corrections.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
